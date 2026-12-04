@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-house-persona.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-house-persona",
+  "package_name": "ovos-skill-house-persona",
+  "pip_spec": "ovos-skill-house-persona",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "L'assistent de la casa",
+  "description": "Quan l'assistent no ho sap, pregunta a l'assistent de la casa: un model més gran que executa la casa. Desactivat fins que l'activis; el text del que has preguntat s'envia a la casa.",
+  "examples": [
+    "Escriu un poema curt sobre la tardor",
+    "Què puc cuinar amb porros i patates?",
+    "Explica'm els forats negres com si tingués deu anys"
+  ],
+  "tags": [
+    "persona",
+    "llm",
+    "fallback",
+    "house",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-house-persona/main/icon.png"
+}

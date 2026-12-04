@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-house-persona.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-house-persona",
+  "package_name": "ovos-skill-house-persona",
+  "pip_spec": "ovos-skill-house-persona",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Husets assistent",
+  "description": "Når assistenten ikke ved det, spørger den husets assistent – en større model, huset kører. Slået fra, til du slår den til; teksten af det, du spurgte om, sendes til huset.",
+  "examples": [
+    "Skriv et kort digt om efteråret",
+    "Hvad kan jeg lave med porrer og kartofler?",
+    "Forklar sorte huller, som om jeg er ti"
+  ],
+  "tags": [
+    "persona",
+    "llm",
+    "fallback",
+    "house",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-house-persona/main/icon.png"
+}

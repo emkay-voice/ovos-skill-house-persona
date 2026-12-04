@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-house-persona.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-house-persona",
+  "package_name": "ovos-skill-house-persona",
+  "pip_spec": "ovos-skill-house-persona",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "O asistente da casa",
+  "description": "Cando o asistente non o sabe, pregúntalle ao asistente da casa: un modelo máis grande que executa a casa. Desactivado ata que o actives; o texto do que preguntaches envíase á casa.",
+  "examples": [
+    "Escribe un poema curto sobre o outono",
+    "Que podo cociñar con porros e patacas?",
+    "Explícame os buratos negros coma se tivese dez anos"
+  ],
+  "tags": [
+    "persona",
+    "llm",
+    "fallback",
+    "house",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-house-persona/main/icon.png"
+}

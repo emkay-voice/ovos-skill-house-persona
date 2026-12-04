@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-house-persona.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-house-persona",
+  "package_name": "ovos-skill-house-persona",
+  "pip_spec": "ovos-skill-house-persona",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "The house's assistant",
+  "description": "When the assistant doesn't know, it asks the house's assistant – a larger model the house runs. Off until you turn it on; the text of what you asked goes to the house.",
+  "examples": [
+    "Write a short poem about autumn",
+    "What should I cook with leeks and potatoes?",
+    "Explain black holes like I'm ten"
+  ],
+  "tags": [
+    "persona",
+    "llm",
+    "fallback",
+    "house",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-house-persona/main/icon.png"
+}

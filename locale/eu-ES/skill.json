@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-house-persona.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-house-persona",
+  "package_name": "ovos-skill-house-persona",
+  "pip_spec": "ovos-skill-house-persona",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Etxeko laguntzailea",
+  "description": "Laguntzaileak ez dakienean, etxeko laguntzaileari galdetzen dio: etxeak exekutatzen duen eredu handiago bati. Itzalita dago piztu arte; galdetu duzunaren testua etxera bidaltzen da.",
+  "examples": [
+    "Idatzi udazkenari buruzko poema labur bat",
+    "Zer prestatu dezaket porru eta patatekin?",
+    "Azaldu zulo beltzak hamar urte izango banitu bezala"
+  ],
+  "tags": [
+    "persona",
+    "llm",
+    "fallback",
+    "house",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-house-persona/main/icon.png"
+}

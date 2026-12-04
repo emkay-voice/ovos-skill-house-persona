@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-skill-house-persona"
+version = "0.0.1a1"
+description = "OpenVoiceOS skill: when the device doesn't know, ask the house's assistant - a larger model the house lends through ovos-PHAL-plugin-peers (ovos.persona). Off until turned on"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "emkay-voice"}]
+maintainers = [{name = "Andreas Lorensen"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "skill", "fallback", "persona", "llm", "peers", "emkay"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = [
+    "ovos-utils>=0.0.38",
+    "ovos-workshop>=0.0.15,<10.0.0",
+    "ovos-bus-client",
+]
+
+[project.optional-dependencies]
+test = ["pytest", "ovos-PHAL-plugin-peers>=0.0.1a11"]
+
+[project.urls]
+Homepage = "https://github.com/emkay-voice/ovos-skill-house-persona"
+Issues = "https://github.com/emkay-voice/ovos-skill-house-persona/issues"
+Emkay = "https://github.com/emkay-voice/emkay"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-house-persona/main/icon.png"
+
+[project.entry-points."opm.skill"]
+"ovos-skill-house-persona.emkay-voice" = "ovos_skill_house_persona:HousePersonaSkill"
+
+[tool.setuptools]
+packages = ["ovos_skill_house_persona"]
+
+[tool.setuptools.package-dir]
+ovos_skill_house_persona = ""
+
+[tool.setuptools.package-data]
+ovos_skill_house_persona = ["locale/**/*"]

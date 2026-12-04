@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-house-persona.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-house-persona",
+  "package_name": "ovos-skill-house-persona",
+  "pip_spec": "ovos-skill-house-persona",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Der Assistent des Hauses",
+  "description": "Wenn der Assistent etwas nicht weiß, fragt er den Assistenten des Hauses – ein größeres Modell, das das Haus ausführt. Aus, bis du es einschaltest; der Text deiner Frage geht an das Haus.",
+  "examples": [
+    "Schreib ein kurzes Gedicht über den Herbst",
+    "Was kann ich mit Lauch und Kartoffeln kochen?",
+    "Erklär mir schwarze Löcher, als wäre ich zehn"
+  ],
+  "tags": [
+    "persona",
+    "llm",
+    "fallback",
+    "house",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-house-persona/main/icon.png"
+}

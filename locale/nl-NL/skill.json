@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-house-persona.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-house-persona",
+  "package_name": "ovos-skill-house-persona",
+  "pip_spec": "ovos-skill-house-persona",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "De assistent van het huis",
+  "description": "Als de assistent het niet weet, vraagt hij het aan de assistent van het huis – een groter model dat het huis draait. Uit totdat je het aanzet; de tekst van je vraag gaat naar het huis.",
+  "examples": [
+    "Schrijf een kort gedicht over de herfst",
+    "Wat kan ik koken met prei en aardappelen?",
+    "Leg zwarte gaten uit alsof ik tien ben"
+  ],
+  "tags": [
+    "persona",
+    "llm",
+    "fallback",
+    "house",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-house-persona/main/icon.png"
+}

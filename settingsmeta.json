@@ -1,0 +1,22 @@
+{
+  "skillMetadata": {
+    "sections": [
+      {
+        "name": "The house's assistant",
+        "fields": [
+          {
+            "name": "label_switch",
+            "type": "label",
+            "label": "Turned on and off where the device chooses where to think (peers' borrowing of ovos.persona). The text of what you asked goes to the house."
+          },
+          {
+            "name": "persona",
+            "type": "text",
+            "label": "The house's persona to ask (empty: the first the house has)",
+            "value": ""
+          }
+        ]
+      }
+    ]
+  }
+}
