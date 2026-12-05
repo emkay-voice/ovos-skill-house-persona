@@ -1,5 +1,9 @@
 # <img src='icon.png' width='50' height='50' style='vertical-align:bottom'/> The house's assistant
 
+> **Retired.** Replaced by [ovos-peer-persona-plugin](https://github.com/emkay-voice/ovos-peer-persona-plugin),
+> which makes the house's assistant a persona on the device itself, the OpenVoiceOS way.
+> This repo is archived and kept for reference.
+
 When the assistant doesn't know, it asks the house's assistant – a larger
 model the house runs (ovos-persona with Ollama on a GPU, say), which a
 tablet or a phone can't.
